@@ -1,0 +1,21 @@
+.feed {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.empty {
+  text-align: center;
+  padding: 2.5rem 1rem;
+  color: #6b7280;
+}
+
+.empty p {
+  margin: 0;
+}
+
+.emptyHint {
+  font-size: 0.875rem;
+  color: #9ca3af;
+  margin-top: 0.25rem !important;
+}
